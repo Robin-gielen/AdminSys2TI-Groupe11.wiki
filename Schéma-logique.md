@@ -1,3 +1,3 @@
 * D'un côté, il y a le client avec son ordinateur.
 * De l'autre côté, il y a un serveur qui contient le service DNS, Web et la Db
-![oui](https://scontent.fbru1-1.fna.fbcdn.net/v/t34.0-12/28833080_10215850477644204_1160301112_n.png?oh=8f9608b71e9672019b6e1b3b222b9538&oe=5AACB1A0)
+![oui](https://scontent-bru2-1.xx.fbcdn.net/v/t1.0-9/29217118_1891685154210302_6559535776873316352_n.png?oh=44b7b938e4c8c3be2b090ee93aa58ea7&oe=5B3C74BE)
