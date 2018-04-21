@@ -10,3 +10,11 @@
 modifier la ligne forwarders en 8.8.8.8
 et ajouter à la fin une ligne : listen-on { any;};
 
+* Dans /etc/bind, modifier le fichier named.conf.local
+Mettre uniquement 
+zone "wt11.ephec-ti.be." {
+        type master;
+        file "/etc/bind/zones/fichierDeZone";
+
+
+
