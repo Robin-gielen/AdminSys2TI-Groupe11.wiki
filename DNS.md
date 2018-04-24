@@ -69,7 +69,7 @@ zone "wt11.ephec-ti.be." {
 3. Enfin, le fichier de zone
 
 `$TTL 1d
-`$ORIGIN wt11.ephec-ti.be.
+$ORIGIN wt11.ephec-ti.be.
 @    1D    IN        SOA       ns.wt11.ephec-ti.be. root.wt11.ephec-ti.be. (
                                1                ; Serial
                               3H                ; Refresh
@@ -83,8 +83,8 @@ zone "wt11.ephec-ti.be." {
 ns                      IN      A       54.37.65.77
 
 ; Services Web
-serverWeb          >     IN      A       54.37.65.77
-www        >             IN      CNAME   serverWeb
+serverWeb               IN      A       54.37.65.77
+www                     IN      CNAME   serverWeb
 b2b                     IN      CNAME   serverWeb
 intranet                IN      CNAME   serverWeb
 
