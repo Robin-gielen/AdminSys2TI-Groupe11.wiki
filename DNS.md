@@ -1,10 +1,16 @@
-* docker pull sameersbn/bind:latest
+# Installation 
 
-* docker run -d --name=bind --dns=127.0.0.1 \
-  --publish=172.17.0.1:53:53/udp --publish=172.17.0.1:10000:10000 \
-  --volume=/srv/docker/bind:/data \
-  --env='ROOT_PASSWORD=SecretPassword' \
-  sameersbn/bind:latest
+Nous avons décidé de travailler avec Bind. Voici l'image (et la commande) que nous avons utilisé.
+
+* sudo docker pull sameersbn/bind:latest
+
+Ensuite, il faut lancer le container. On va utiliser la commande _run_ + quelques options. 
+
+* docker run --name bind -d --restart=always --publish 53:53/tcp --publish 53:53/udp --publish 10000:10000/tcp -v /home/nomUser/bind/:/data sameersbn/bind:latest
+
+Enfin, pour pouvoir naviguer dans ce container, il faut exécuter cette commande :  
+
+* docker exec -it Bind bash
 
 * Dans /dns/bind/etc , modifier le fichier named.conf.options
 modifier la ligne forwarders en 8.8.8.8
