@@ -16,14 +16,13 @@ Enfin, pour pouvoir naviguer dans ce container, il faut exécuter cette commande
 
 Il y a 2 fichiers à modifier et 1 à créer.
 
-1. Tout d'abord, le fichier named.conf.options.
+### 1. Tout d'abord, le fichier named.conf.options
 
 Son chemin est /dns/bind/etc.
 
 Voici ce que le fichier doit contenir comme ligne
 
-` Le début
-options {
+` options { 
         directory "/var/cache/bind";
 
         // If there is a firewall between you and nameservers you want
@@ -48,11 +47,29 @@ options {
         auth-nxdomain no;    # conform to RFC1035
         listen-on {any;};
         listen-on-v6 { any; };
-};
-La fin
-`
+};`
+Ca va servir à rajouter l'adresse DNS de Google afin d'avoir accès à internet. On a également ajouté la ligne listen on pour mettre l'ip pour le DNS interne de l'entreprise.
 
-* Dans /dns/bind/etc , modifier le fichier named.conf.options
+### 2. Ensuite, le fichier named.conf.local
+
+Voici le contenu du fichier
+
+`//
+// Do any local configuration here
+//
+
+// Consider adding the 1918 zones here, if they are not used in your
+// organization
+//include "/etc/bind/zones.rfc1918";
+zone "wt11.ephec-ti.be." {
+         type master;
+         file "/etc/bind/zones/db.wt11.ephec-ti.be";
+};`
+
+
+On ajoute une zone pour que Bind soit le serveur maître.
+
+Dans /dns/bind/etc , modifier le fichier named.conf.options
 modifier la ligne forwarders en 8.8.8.8
 et ajouter à la fin une ligne : listen-on { any;};
 
