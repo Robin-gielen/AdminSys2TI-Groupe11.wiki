@@ -22,8 +22,7 @@ Son chemin est /dns/bind/etc.
 
 Voici ce que le fichier doit contenir comme ligne
 
-`
-options {
+` "options {
         directory "/var/cache/bind";
 
         // If there is a firewall between you and nameservers you want
