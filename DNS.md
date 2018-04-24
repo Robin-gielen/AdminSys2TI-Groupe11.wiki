@@ -47,14 +47,14 @@ Voici ce que le fichier doit contenir comme ligne
         auth-nxdomain no;    # conform to RFC1035
         listen-on {any;};
         listen-on-v6 { any; };
-};`
+}; `
 Ca va servir à rajouter l'adresse DNS de Google afin d'avoir accès à internet. On a également ajouté la ligne listen on pour mettre l'ip pour le DNS interne de l'entreprise.
 
 ### 2. Ensuite, le fichier named.conf.local
 
 Voici le contenu du fichier
 
-`//
+` //
 // Do any local configuration here
 //
 
@@ -64,20 +64,34 @@ Voici le contenu du fichier
 zone "wt11.ephec-ti.be." {
          type master;
          file "/etc/bind/zones/db.wt11.ephec-ti.be";
-};`
+}; `
+
+3. Enfin, le fichier de zone
+
+`$TTL 1d
+$ORIGIN wt11.ephec-ti.be.
+@    1D    IN        SOA       ns.wt11.ephec-ti.be. root.wt11.ephec-ti.be. (
+                              1                ; Serial
+                             3H                ; Refresh
+                             15                ; Retry
+                             1w                ; Expiree
+                             3h )              ; Negative Cache TTL
+; Name servers, type NS
+                        IN      NS      ns.wt11.ephec-ti.be.
+
+; Name servers, type A
+ns                      IN      A       54.37.65.77
+
+; Services Web
+serverWeb               IN      A       54.37.65.77
+www                     IN      CNAME   serverWeb
+b2b                     IN      CNAME   serverWeb
+intranet                IN      CNAME   serverWeb
 
 
-On ajoute une zone pour que Bind soit le serveur maître.
 
-Dans /dns/bind/etc , modifier le fichier named.conf.options
-modifier la ligne forwarders en 8.8.8.8
-et ajouter à la fin une ligne : listen-on { any;};
-
-* Dans /etc/bind, modifier le fichier named.conf.local
-Mettre uniquement 
-zone "wt11.ephec-ti.be." {
-        type master;
-        file "/etc/bind/zones/fichierDeZone";
+wt11.ephec-ti.be.                    IN                NS                   ns.wt11.ephec-ti.be.
+ns.wt11.ephec-ti.be.                IN                A                    54.37.65.77`
 
 
 
