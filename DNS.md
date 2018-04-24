@@ -1,4 +1,4 @@
-# Installation 
+## Installation 
 
 Nous avons décidé de travailler avec Bind. Voici l'image (et la commande) que nous avons utilisé.
 
@@ -11,6 +11,8 @@ Ensuite, il faut lancer le container. On va utiliser la commande _run_ + quelque
 Enfin, pour pouvoir naviguer dans ce container, il faut exécuter cette commande :  
 
 * docker exec -it Bind bash
+
+## Configuration
 
 * Dans /dns/bind/etc , modifier le fichier named.conf.options
 modifier la ligne forwarders en 8.8.8.8
