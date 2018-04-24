@@ -22,7 +22,8 @@ Son chemin est /dns/bind/etc.
 
 Voici ce que le fichier doit contenir comme ligne
 
-` "options {
+` Le début
+options {
         directory "/var/cache/bind";
 
         // If there is a firewall between you and nameservers you want
@@ -48,6 +49,7 @@ Voici ce que le fichier doit contenir comme ligne
         listen-on {any;};
         listen-on-v6 { any; };
 };
+La fin
 `
 
 * Dans /dns/bind/etc , modifier le fichier named.conf.options
