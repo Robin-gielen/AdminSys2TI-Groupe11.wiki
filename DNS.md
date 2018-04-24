@@ -91,7 +91,7 @@ intranet                IN      CNAME   serverWeb
 
 
 wt11.ephec-ti.be.                    IN                NS                   ns.wt11.ephec-ti.be.
-ns.wt11.ephec-ti.be.                IN          `      A                    54.37.65.77`
+ns.wt11.ephec-ti.be.                 IN                A                    54.37.65.77`
 
 
 
