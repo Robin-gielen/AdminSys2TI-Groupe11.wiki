@@ -10,7 +10,7 @@ Ensuite, il faut lancer le container. On va utiliser la commande _run_ + quelque
 
 Enfin, pour pouvoir naviguer dans ce container, il faut exécuter cette commande :  
 
-* `docker exec -it Bind bash`
+* `docker exec -it bind bash`
 
 ## Configuration
 
