@@ -1,4 +1,4 @@
-Installation
+### Installation
 Nous avons décidé de travailler avec mysql server. Voici l'image (et la commande) que nous avons utilisé.
 docker pull `mysql/mysql-server:latest`
 Ensuite, il faut lancer le container. On va utiliser la commande run + quelques options.
