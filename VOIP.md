@@ -10,7 +10,8 @@ Et ensuite l'a lancer :
 
 Ce fichier va nous permettre de créer des utilisateurs
 
-`[default_template](!)              ; Nom du template . Le « ! » indique qu’il s’agit d’un Template
+`
+[default_template](!)              ; Nom du template . Le « ! » indique qu’il s’agit d’un Template
 type=friend                        ; Type d'objet SIP (friend = utilisateur)
 host=dynamic                       ; L’utilisateur n’est pas associé à une IP fixe
 dtmfmode=rfc2833                   ; Mode DTMF
@@ -43,20 +44,13 @@ context = Direction
 
 
 [200](default_template)
-type=peer
-fullname = Compta Alt 
-username = comptaalt
-secret = password
-context = Administration
-
-[201](default_template)
 fullname = Comptable 1
 username = comptable1
 secret = password
 mailbox = 200
 context = Administration
 
-[202](default_template)
+[201](default_template)
 fullname = Comptable 2
 username = comptable2
 secret = password
@@ -78,8 +72,8 @@ mailbox = 211
 context = Administration
 
 [300](default_template)        ; Numéro SIP et Template utilisé
-fullname = Atelier             ; Nom complet de l'utilisateur
-username = atelier             ; Nom d'utilisateur
+fullname = Ouvrier            ; Nom complet de l'utilisateur
+username = ouvrier             ; Nom d'utilisateur
 secret=password                ; Mot de passe
 mailbox = 200                  ; N° de boîte vocale
 context=Atelier                 ; Contexte de l’utilisateur
