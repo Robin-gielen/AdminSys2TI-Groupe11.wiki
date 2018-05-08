@@ -112,6 +112,7 @@ saycid=no           ; Dicte le numéro de l'appelant avant de jouer le message q
             <th>Services/Personnels</th>
             <th align="center">Numéro</th>
             <th align="right">Ligne min-max</th>
+            <th>utilité</th>
         </tr>
     </thead>
     <tbody>
