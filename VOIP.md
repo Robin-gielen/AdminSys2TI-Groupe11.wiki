@@ -33,11 +33,11 @@ secret=password                ; Mot de passe
 mailbox = 100                  ; N° de boîte vocale
 context= Direction                 ; Contexte de l’utilisateur
 
-[105](default_template)
+[110](default_template)
 fullname = Secretaire
 username = secretaire
 secret = password
-mailbox = 105
+mailbox = 110
 context = Direction
 
 
@@ -74,7 +74,7 @@ fullname = Ouvrier            ; Nom complet de l'utilisateur
 username = ouvrier             ; Nom d'utilisateur
 secret=password                ; Mot de passe
 mailbox = 200                  ; N° de boîte vocale
-context=Atelier                 ; Contexte de l’utilisateur
+context=Ouvrier                 ; Contexte de l’utilisateur
 
 `
 
@@ -91,7 +91,7 @@ saycid=no           ; Dicte le numéro de l'appelant avant de jouer le message q
 
 [Direction]
 100 => 1234, Direction
-105 => 1234, Secretaire
+110 => 1234, Secretaire
 
 [Administration]
 200 => 1234, Comptable 1
