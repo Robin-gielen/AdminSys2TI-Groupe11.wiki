@@ -132,6 +132,7 @@ saycid=no           ; Dicte le numéro de l'appelant avant de jouer le message q
             <th>Comptables</th>
             <td align="center"></td>
             <td align="right">200-209</td>
+            <td>Ils se trouvent à 2 endroits différents. Ils peuvent appeler l'exterieur et l'interieur sauf le directeur. L'appel se fait sur les 2 lignes, le 1er qui décroche a l'appel.</td>
         </tr>
         <tr>
             <td></td>
@@ -147,6 +148,7 @@ saycid=no           ; Dicte le numéro de l'appelant avant de jouer le message q
             <th>Commerciaux</th>
             <td align="center"></td>
             <td align="right">210-299</td>
+            <td> Peuvent joindre l'exterieur et l'interieur sauf le directeur.</td>
         </tr>
         <tr>
             <td></td>
@@ -162,6 +164,7 @@ saycid=no           ; Dicte le numéro de l'appelant avant de jouer le message q
             <th>Ouvrier</th>
             <td align="center">200</td>
             <td align="right">300</td>
+            <td> Poste fixe pour appeler en interne sauf le directeur </td>
         </tr>
     </tbody>
 </table>
