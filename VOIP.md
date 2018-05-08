@@ -80,7 +80,7 @@ context=Ouvrier                 ; Contexte de l’utilisateur
 
 ## voicemail.conf
 
-`
+<code>
 [general]
 maxmsg=100          ; Nombre max de message sur la Voicemail. Si elle est pleine, il n'est pas possible de rajouter des messages
 maxsecs=0           ; Durée max d'un message. "0" = pas de limite
@@ -102,7 +102,7 @@ saycid=no           ; Dicte le numéro de l'appelant avant de jouer le message q
 
 [Ouvrier]
 300 => 1234, Ouvrier
-`
+</code>
 
 ## Dial Plan
 
