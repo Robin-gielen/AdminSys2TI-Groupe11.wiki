@@ -109,16 +109,16 @@ saycid=no           ; Dicte le numéro de l'appelant avant de jouer le message q
 <table>
     <thead>
         <tr>
-            <th>header 1</th>
-            <th align="center">header 2</th>
-            <th align="right">header 3</th>
+            <th>Services/Personnels</th>
+            <th align="center">Numéro</th>
+            <th align="right">Ligne min-max</th>
         </tr>
     </thead>
     <tbody>
         <tr>
-            <td>line 1</td>
-            <td align="center">1</td>
-            <td align="right">value</td>
+            <td>Directeur</td>
+            <td align="center">100</td>
+            <td align="right">100</td>
         </tr>
         <tr>
             <td>row 2</td>
