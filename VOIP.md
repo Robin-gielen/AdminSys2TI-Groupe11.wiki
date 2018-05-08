@@ -116,24 +116,24 @@ saycid=no           ; Dicte le numéro de l'appelant avant de jouer le message q
     </thead>
     <tbody>
         <tr>
-            <td>Directeur</td>
+            <td>**Directeur**</td>
             <td align="center">100</td>
             <td align="right">100</td>
         </tr>
         <tr>
-            <td>Secretaire</td>
+            <td>**Secretaire**</td>
             <td align="center">110</td>
             <td align="right">110</td>
         </tr>
         <tr>
-            <td>Comptables</td>
+            <td>**Comptables**</td>
             <td align="center"></td>
             <td align="right">200-209</td>
         </tr>
         <tr>
             <td></td>
             <td align="center">200</td>
-            <td align="right">/td>
+            <td align="right"></td>
         </tr>
         <tr>
             <td></td>
@@ -141,7 +141,7 @@ saycid=no           ; Dicte le numéro de l'appelant avant de jouer le message q
             <td align="right"></td>
         </tr>
         <tr>
-            <td>Commerciaux</td>
+            <td>**Commerciaux**</td>
             <td align="center"></td>
             <td align="right">210-299</td>
         </tr>
@@ -156,7 +156,7 @@ saycid=no           ; Dicte le numéro de l'appelant avant de jouer le message q
             <td align="right"></td>
         </tr>
         <tr>
-            <td>Ouvrier</td>
+            <td>**Ouvrier**</td>
             <td align="center">200</td>
             <td align="right">300</td>
         </tr>
