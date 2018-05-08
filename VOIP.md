@@ -120,11 +120,13 @@ saycid=no           ; Dicte le numéro de l'appelant avant de jouer le message q
             <th>Directeur</th>
             <td align="center">100</td>
             <td align="right">100</td>
+            <td> Il peut joindre l'intérieur et l'extérieur. Il ne peut être joignable que par le secretaire.</td>
         </tr>
         <tr>
             <th>Secretaire</th>
             <td align="center">110</td>
             <td align="right">110</td>
+            <td> Peut joindre n'importe qui. Les appels vers le directeur transitent par le secretaire.
         </tr>
         <tr>
             <th>Comptables</th>
