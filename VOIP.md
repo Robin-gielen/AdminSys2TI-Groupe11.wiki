@@ -24,9 +24,7 @@ callwaiting = yes                  ; L’utilisateur peut mettre des appels en a
 transfer=yes                       ; L’utilisateur peut transférer des appels
 canpark=yes                        ; L’utilisateur peut mettre des appels dans le parking
 hasvoicemail=yes                   ; L’utilisateur possède une boîte vocale
-deny=0.0.0.0/0.0.0.0               ; Range d’IP non-autorisées pour le client
-permit=192.168.1.0/255.255.255.0   ; Range d’IP autorisées pour le client
-qualify=yes                        ; Permet le monitoring
+
 
 [100](default_template)        ; Numéro SIP et Template utilisé
 fullname = Directeur           ; Nom complet de l'utilisateur us
