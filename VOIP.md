@@ -10,7 +10,7 @@ Et ensuite l'a lancer :
 
 Ce fichier va nous permettre de créer des utilisateurs
 
-<code>
+<code type="vim">
 [default_template](!)              ; Nom du template . Le « ! » indique qu’il s’agit d’un Template
 type=friend                        ; Type d'objet SIP (friend = utilisateur)
 host=dynamic                       ; L’utilisateur n’est pas associé à une IP fixe
