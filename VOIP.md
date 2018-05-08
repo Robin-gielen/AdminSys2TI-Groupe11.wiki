@@ -121,14 +121,44 @@ saycid=no           ; Dicte le numéro de l'appelant avant de jouer le message q
             <td align="right">100</td>
         </tr>
         <tr>
-            <td>row 2</td>
-            <td align="center">2</td>
-            <td align="right">value</td>
+            <td>Secretaire</td>
+            <td align="center">110</td>
+            <td align="right">110</td>
         </tr>
         <tr>
-            <td>line 3</td>
-            <td align="center">3</td>
-            <td align="right">value</td>
+            <td>Comptables</td>
+            <td align="center"></td>
+            <td align="right">200-209</td>
+        </tr>
+        <tr>
+            <td></td>
+            <td align="center">200</td>
+            <td align="right">/td>
+        </tr>
+        <tr>
+            <td></td>
+            <td align="center">201</td>
+            <td align="right"></td>
+        </tr>
+        <tr>
+            <td>Commerciaux</td>
+            <td align="center"></td>
+            <td align="right">210-299</td>
+        </tr>
+        <tr>
+            <td></td>
+            <td align="center">210</td>
+            <td align="right"></td>
+        </tr>
+        <tr>
+            <td></td>
+            <td align="center">211</td>
+            <td align="right"></td>
+        </tr>
+        <tr>
+            <td>Ouvrier</td>
+            <td align="center">200</td>
+            <td align="right">300</td>
         </tr>
     </tbody>
 </table>
