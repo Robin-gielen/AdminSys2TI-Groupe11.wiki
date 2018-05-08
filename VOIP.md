@@ -10,7 +10,7 @@ Et ensuite l'a lancer :
 
 Ce fichier va nous permettre de créer des utilisateurs
 
-<code type="vim">
+<samp>
 [default_template](!)              ; Nom du template . Le « ! » indique qu’il s’agit d’un Template
 type=friend                        ; Type d'objet SIP (friend = utilisateur)
 host=dynamic                       ; L’utilisateur n’est pas associé à une IP fixe
@@ -75,7 +75,7 @@ username = ouvrier             ; Nom d'utilisateur
 secret=password                ; Mot de passe
 mailbox = 200                  ; N° de boîte vocale
 context=Ouvrier                 ; Contexte de l’utilisateur
-</code>
+</samp>
 
 
 ## voicemail.conf
