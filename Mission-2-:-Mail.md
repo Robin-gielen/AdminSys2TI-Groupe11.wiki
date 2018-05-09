@@ -16,10 +16,10 @@ Ensuite il faut récupérer les fichiers:
 Maintenant on peut modifier le fichier .env que l'on a récupérer (vi .env)
 
 Création de compte mail : 
-./setup.sh email add user@domain
+`./setup.sh email add user@domain`
 
 Création des clés DKIM
-./setup.sh config dkim
+`./setup.sh config dkim`
 
 Et enfin on peut lancer le conteneur en utilisant la commande suivante : 
 (avant ça il faut être sur d'avoir installer docker-compose et de s'être donner les droits sur docker compose : chmod a+x)
