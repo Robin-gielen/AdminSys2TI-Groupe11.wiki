@@ -22,7 +22,7 @@ Son chemin est /dns/bind/etc.
 
 Voici ce que le fichier doit contenir comme ligne
 
-`options { `
+<pre><code>options { `
         `directory "/var/cache/bind";`
 
         `// If there is a firewall between you and nameservers you want`
@@ -47,14 +47,14 @@ Voici ce que le fichier doit contenir comme ligne
         `auth-nxdomain no;    # conform to RFC1035`
         `listen-on {any;};`
         `listen-on-v6 { any; };`
-`};`
+`};</code></pre>
 Ca va servir à rajouter l'adresse DNS de Google afin d'avoir accès à internet. On a également ajouté la ligne listen on pour mettre l'ip pour le DNS interne de l'entreprise.
 
 ### 2. Ensuite, le fichier named.conf.local
 
 Voici le contenu du fichier
 
-` //
+<pre><code> //
 // Do any local configuration here
 //
 
@@ -64,11 +64,11 @@ Voici le contenu du fichier
 zone "wt11.ephec-ti.be." {
          type master;
          file "/etc/bind/zones/db.wt11.ephec-ti.be";
-}; `
+}; </code></pre>
 
 3. Enfin, le fichier de zone
 
-`$TTL 1d
+<pre><code>$TTL 1d
 $ORIGIN wt11.ephec-ti.be.
 @    1D    IN        SOA       ns.wt11.ephec-ti.be. root.wt11.ephec-ti.be. (
                                1                ; Serial
@@ -91,7 +91,7 @@ intranet                IN      CNAME   serverWeb
 
 
 wt11.ephec-ti.be.                    IN                NS                   ns.wt11.ephec-ti.be.
-ns.wt11.ephec-ti.be.                 IN                A                    54.37.65.77`
+ns.wt11.ephec-ti.be.                 IN                A                    54.37.65.77</code></pre>
 
 
 
