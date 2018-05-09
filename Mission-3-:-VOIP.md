@@ -10,7 +10,7 @@ Et ensuite l'a lancer :
 
 Ce fichier va nous permettre de créer des utilisateurs
 
-<samp>
+<pre><code>
 [default_template](!)              ; Nom du template . Le « ! » indique qu’il s’agit d’un Template
 type=friend                        ; Type d'objet SIP (friend = utilisateur)
 host=dynamic                       ; L’utilisateur n’est pas associé à une IP fixe
@@ -75,12 +75,12 @@ username = ouvrier             ; Nom d'utilisateur
 secret=password                ; Mot de passe
 mailbox = 200                  ; N° de boîte vocale
 context=Ouvrier                 ; Contexte de l’utilisateur
-</samp>
+</code></pre>
 
 
 ## voicemail.conf
 
-<code>
+<pre><code>
 [general]
 maxmsg=100          ; Nombre max de message sur la Voicemail. Si elle est pleine, il n'est pas possible de rajouter des messages
 maxsecs=0           ; Durée max d'un message. "0" = pas de limite
@@ -102,7 +102,7 @@ saycid=no           ; Dicte le numéro de l'appelant avant de jouer le message q
 
 [Ouvrier]
 300 => 1234, Ouvrier
-</code>
+</code></pre>
 
 ## Dial Plan
 
