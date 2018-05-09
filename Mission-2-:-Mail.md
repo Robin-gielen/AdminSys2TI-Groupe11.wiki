@@ -1,9 +1,9 @@
 On s'est basé sur ce tutoriel et cette image : https://github.com/tomav/docker-mailserver.
 
-Installation
+## Installation
 
 Il faut d'abord télécharger l'image avec la commande: 
-docker pull tvial/docker-mailserver:latest
+`docker pull tvial/docker-mailserver:latest`
 Ensuite il faut récupérer les fichiers:
  
         * docker-compose.yml:
