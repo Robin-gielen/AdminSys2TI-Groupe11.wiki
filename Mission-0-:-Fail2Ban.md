@@ -19,14 +19,14 @@ ignoreregex = \[f2b-loop.*\]\s+Ban\s+<HOST>
 
 Et pour finir, aller dans le fichier /etc/fail2ban/jail.local et remplacer ces valeurs : 
 
-`[DEFAULT]
+<pre><code>[DEFAULT]
 bantime  = 10800 ;3 hours
 findtime  = 86400 ;1 day
-maxretry = 5`
+maxretry = 5</code></pre>
 
 et toujours dans ce fichier, ajouter ces lignes : 
 
-`[f2b-loop2]
+<pre><code>[f2b-loop2]
 enabled = true
 filter = f2b-loop
 bantime = 86400 ;1 day
@@ -56,7 +56,8 @@ filter = f2b-loop
 bantime = 15552000 ;6 months
 findtime = 31536000 ;1 year
 logpath = /var/log/fail2ban.log
-maxretry = 9`
+maxretry = 9
+</code></pre>
 
 
 Source : http://blog.shanock.com/fail2ban-increased-ban-times-for-repeat-offenders/
