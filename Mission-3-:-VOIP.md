@@ -162,7 +162,7 @@ saycid=no           ; Dicte le numéro de l'appelant avant de jouer le message q
         </tr>
         <tr>
             <th>Ouvrier</th>
-            <td align="center">200</td>
+            <td align="center">300</td>
             <td align="right">300</td>
             <td> Poste fixe pour appeler en interne sauf le directeur </td>
         </tr>
