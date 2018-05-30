@@ -19,7 +19,7 @@ Options :
 
 -e : Permet de paramétrer un utilisateur et d’initialiser la base de données
 
-	- Il est bien évidemment nécessaire de remplacer username et passwd par le nom d’utilisateur et le mot de passe souhaités.
+- Il est bien évidemment nécessaire de remplacer username et passwd par le nom d’utilisateur et le mot de passe souhaités.
 
 -v : Créer un volume entre les fichiers du vps et du containeur
 Après avoir téléchargé et lancé l’image, il est nécessaire de créer les différentes tables dans la base de données. De plus, un script de remplissage de la base de données avec des données fictives est disponible, dans le cas où l’utilisateur souhaiterait avoir un certain échantillon de données disponible.
