@@ -6,7 +6,7 @@ Lancement de l’image :
 
 `docker run --name voip -d 
 -p 5060:5060/udp
--v /path/to/config/:/data 
+-p 5060:5060/tcp
 robingielen/voip`
 
 Options :
