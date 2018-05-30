@@ -23,6 +23,8 @@ Options :
 
 -v : Créer un volume entre les fichiers du vps et du containeur
 
+robingielen/mysql-server: Image docker utilisée
+
 Après avoir téléchargé et lancé l’image, il est nécessaire de créer les différentes tables dans la base de données. 
 
 De plus, un script de remplissage de la base de données avec des données fictives est disponible, dans le cas où l’utilisateur souhaiterait avoir un certain échantillon de données disponible.
