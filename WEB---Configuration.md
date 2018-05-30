@@ -5,7 +5,8 @@ Changer l’apparence des pages web se fait en changeant directement les fichier
 
 -	Changer les pages web disponibles (ajout/suppression/modification du comportement)
 
-Pour changer les pages web qui sont disponibles ou le comportement du serveur web, il est nécessaire de modifier le Dockerfile et de build l’image par après. En effet, les différents sites doivent être placés dans un dossier /sites (au même endroit que le Dockerfile), et ajoutés via les commandes « COPY » et « RUN ln » dans le Dockerfile.
+Pour changer les pages web qui sont disponibles ou le comportement du serveur web, il est nécessaire de modifier le Dockerfile et de build l’image par après. 
+En effet, les différents sites doivent être placés dans un dossier /sites (au même endroit que le Dockerfile), et ajoutés via les commandes « COPY » et « RUN ln » dans le Dockerfile.
 
 Par exemple, si on veut ajouter la page accueil.wt11.ephec-ti.be : 
 1)	Créer la page html pour l’accueil et la placer dans le dossier html
