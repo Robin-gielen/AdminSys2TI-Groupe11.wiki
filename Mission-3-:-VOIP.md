@@ -12,6 +12,8 @@ Et ensuite l'a lancer :
 
 [Voici les fichiers de configuration à modifier](https://github.com/Robin-gielen/AdminSys2TI-Groupe11/tree/master/VOIP)
 
+Pour l'ajout/suppression d'un utilisateur, référencez-vous au fichier users.conf
+
 ## Dial Plan
 
 <table>
