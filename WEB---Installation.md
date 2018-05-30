@@ -8,7 +8,7 @@ Lancement de l’image :
 	-p 80 :80 
 	-p 443 :443 
 	-v /path/to/html/files/:/var/www/html 
-web`
+robingielen/webserver`
 
 Options :
 
