@@ -9,7 +9,7 @@ Lancement de l’image :
 	-e ‘DB_PASS=passwd’ 
 	-e ‘DB_NAME=woodytoys’ 
 	-v /path/to/files/:/var/lib/mysql 
-mysql`
+robingielen/mysql-server`
 
 Options :
 
