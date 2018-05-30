@@ -1,6 +1,6 @@
 Installation 
 
-	Téléchargement de l’image :
+Téléchargement de l’image :
 
 docker pull sameersbn/bind :latest
 
