@@ -1,10 +1,10 @@
 Les fichiers suivants sont les fichiers de configuration de BIND :
 
-Déclaration des ACL et des deux fichiers de zone 
+- Déclaration des ACL et des deux fichiers de zone :
 
 `/etc/bind/named.conf.local `
 
-Fichiers de zone utilisés :
+- Fichiers de zone :
 
 `/etc/bind/zones/zones-internal -> trafic interne au réseau.`
 
