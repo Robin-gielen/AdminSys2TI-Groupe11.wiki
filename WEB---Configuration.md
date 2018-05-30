@@ -1,7 +1,9 @@
 Changer la configuration du serveur web peut vouloir dire deux choses différentes :
 -	Changer l’apparence des pages web
 
-Changer l’apparence des pages web se fait en changeant directement les fichiers html/php ou autres. Etant donné que nous utilisons un volume pour faciliter la modification des fichiers, ces fichiers sont à placer dans un dossier /html qui sera référencé par l’option -v de la commande docker run (`-v /path/to/html/files/:/var/www/html`). 
+Changer l’apparence des pages web se fait en changeant directement les fichiers html/php ou autres. 
+
+Etant donné que nous utilisons un volume pour faciliter la modification des fichiers, ces fichiers sont à placer dans un dossier /html qui sera référencé par l’option -v de la commande docker run (`-v /path/to/html/files/:/var/www/html`). 
 
 -	Changer les pages web disponibles (ajout/suppression/modification du comportement)
 
