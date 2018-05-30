@@ -23,6 +23,8 @@ Ensuite il faut récupérer les fichiers:
 * Demarrer le container en faisant
 `docker-compose up -d mail`
 
-Création de compte mail : 
+Pour créer une adresse mail, voici la commande : 
 `./setup.sh email add user@domain`
 
+Pour supprimer une adresse : 
+`./setup.sh email del user@domain`
