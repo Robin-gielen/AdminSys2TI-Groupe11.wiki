@@ -1,9 +1,20 @@
-## Installation
+Téléchargement de l’image :
 
-Nous allons utiliser ce tutoriel qui fournit l'image : https://hub.docker.com/r/matiuso/debisterisk/ et ce tutoriel qui explique comment utiliser Asterisk https://www.networklab.fr/configuration-basique-dasterisk/
+`docker pull robingielen/voip`
 
-Donc tout d'abord, il faut installer l'image : 
-`docker pull matiuso/debisterisk`
+Lancement de l’image :
 
-Et ensuite l'a lancer : 
-`docker run -dti --name=voip2 -p 5060:5060 -p 5060:5060/udp matiuso/debisterisk`
+`docker run --name voip -d 
+-p 5060:5060/udp
+-v /path/to/config/:/data 
+robingielen/voip`
+
+Options :
+
+--name : Spécifie le nom du containeur après lancement
+
+-d : Détache l’invite de commande après avoir lancer le containeur
+
+-p : Spécifie au containeur sur quel port écouter
+
+-v : Créer un volume entre les fichiers du vps et du containeur
