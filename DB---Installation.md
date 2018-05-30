@@ -22,10 +22,15 @@ Options :
 - Il est bien évidemment nécessaire de remplacer username et passwd par le nom d’utilisateur et le mot de passe souhaités.
 
 -v : Créer un volume entre les fichiers du vps et du containeur
-Après avoir téléchargé et lancé l’image, il est nécessaire de créer les différentes tables dans la base de données. De plus, un script de remplissage de la base de données avec des données fictives est disponible, dans le cas où l’utilisateur souhaiterait avoir un certain échantillon de données disponible.
+
+Après avoir téléchargé et lancé l’image, il est nécessaire de créer les différentes tables dans la base de données. 
+
+De plus, un script de remplissage de la base de données avec des données fictives est disponible, dans le cas où l’utilisateur souhaiterait avoir un certain échantillon de données disponible.
+
 Pour cela, il faut effectuer les commandes suivantes :
-1)	docker exec -ti mysql bash                 -> mysql étant le nom du containeur utilisé
-2)	mysql -u username -p < /var/lib/mysql/config/create_db.sql 	-> changer username par le nom d’utilisateur choisi
+
+1)	`docker exec -ti mysql bash `                -> mysql étant le nom du containeur utilisé
+2)	`mysql -u username -p < /var/lib/mysql/config/create_db.sql` 	-> changer username par le nom d’utilisateur choisi
 3)	Entrer le mot de passe précédemment choisi
-4)	mysql -u username -p < /var/lib/mysql/config/fill_db.sql
+4)	`mysql -u username -p < /var/lib/mysql/config/fill_db.sql`
 5)	Entrer le mot de passe précédemment choisi 
