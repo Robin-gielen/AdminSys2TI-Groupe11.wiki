@@ -8,8 +8,6 @@
 
 2.3 [Monitoring](https://github.com/Robin-gielen/AdminSys2TI-Groupe11/wiki/DNS---Installation )
 
-2.4 [Troubleshooting](https://github.com/Robin-gielen/AdminSys2TI-Groupe11/wiki/DNS---Troubleshooting)
-
 3 WEB 
 
 3.1 [Installation ](https://github.com/Robin-gielen/AdminSys2TI-Groupe11/wiki/DNS---Installation )
