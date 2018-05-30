@@ -54,6 +54,6 @@
 
 9 Rapports échéances précédentes
 
-9.1 [Mission 1 - Client](https://github.com/Robin-gielen/AdminSys2TI-Groupe11/Rapports/AdminSysRes Mission 1 - Client.pdf)
+9.1 [Mission 1 - Client](AdminSys2TI-Groupe11/Rapports/AdminSysRes Mission 1 - Client.pdf)
 
-9.2 [Mission 1 - Technique](https://github.com/Robin-gielen/AdminSys2TI-Groupe11/Rapports/AdminSysRes Mission 1 - Technique.pdf)
+9.2 [Mission 1 - Technique](AdminSys2TI-Groupe11/Rapports/AdminSysRes Mission 1 - Technique.pdf)
