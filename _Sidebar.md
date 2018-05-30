@@ -54,6 +54,6 @@
 
 9 Rapports échéances précédentes
 
-9.1 [Mission 1 - Client](AdminSys2TI-Groupe11/Rapports/AdminSysRes Mission1-Client.pdf)
+9.1 [Mission 1 - Client](AdminSys2TI-Groupe11/Rapports/AdminSysResMission1-Client.pdf)
 
-9.2 [Mission 1 - Technique](AdminSys2TI-Groupe11/Rapports/AdminSysRes Mission1-Technique.pdf)
+9.2 [Mission 1 - Technique](AdminSys2TI-Groupe11/Rapports/AdminSysResMission1-Technique.pdf)
