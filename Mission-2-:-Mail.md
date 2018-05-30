@@ -28,3 +28,8 @@ Pour créer une adresse mail, voici la commande :
 
 Pour supprimer une adresse : 
 `./setup.sh email del user@domain`
+
+
+## Troubleshooting
+
+https://www.mail-tester.com/
