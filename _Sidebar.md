@@ -43,3 +43,7 @@
 6.3 [Monitoring](https://github.com/Robin-gielen/AdminSys2TI-Groupe11/wiki/VoIP---Monitoring)
 
 6.4 [Troubleshooting](https://github.com/Robin-gielen/AdminSys2TI-Groupe11/wiki/VoIP---Troubleshooting)
+
+7 [Schema Logique](https://github.com/Robin-gielen/AdminSys2TI-Groupe11/wiki/Sch%C3%A9ma-logique)
+
+8 [Schema Physique](https://github.com/Robin-gielen/AdminSys2TI-Groupe11/wiki/Sch%C3%A9ma-physique)
