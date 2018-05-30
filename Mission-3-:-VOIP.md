@@ -19,7 +19,6 @@ Et ensuite l'a lancer :
         <tr>
             <th>Services/Personnels</th>
             <th align="center">Numéro</th>
-            <th align="right">Ligne min-max</th>
             <th>utilité</th>
         </tr>
     </thead>
@@ -27,51 +26,46 @@ Et ensuite l'a lancer :
         <tr>
             <th>Directeur</th>
             <td align="center">100</td>
-            <td align="right">100</td>
             <td> Il peut joindre l'intérieur et l'extérieur. Il ne peut être joignable que par le secretaire.</td>
         </tr>
         <tr>
             <th>Secretaire</th>
             <td align="center">110</td>
-            <td align="right">110</td>
             <td> Peut joindre n'importe qui. Les appels vers le directeur transitent par le secretaire.</td>
         </tr>
         <tr>
             <th>Comptables</th>
             <td align="center"></td>
-            <td align="right">200-209</td>
             <td>Ils se trouvent à 2 endroits différents. Ils peuvent appeler l'exterieur et l'interieur sauf le directeur. L'appel se fait sur les 2 lignes, le 1er qui décroche a l'appel.</td>
         </tr>
         <tr>
-            <td></td>
+            <td>Comptable Bureau</td>
             <td align="center">200</td>
-            <td align="right"></td>
         </tr>
         <tr>
             <td></td>
             <td align="center">201</td>
-            <td align="right"></td>
+        </tr>
+        <tr>
+            <td></td>
+            <td align="center">202</td>
         </tr>
         <tr>
             <th>Commerciaux</th>
             <td align="center"></td>
-            <td align="right">210-299</td>
             <td> Peuvent joindre l'exterieur et l'interieur sauf le directeur.</td>
         </tr>
         <tr>
             <td></td>
-            <td align="center">210</td>
-            <td align="right"></td>
+            <td align="center">300</td>
         </tr>
         <tr>
             <td></td>
-            <td align="center">211</td>
-            <td align="right"></td>
+            <td align="center">301</td>
         </tr>
         <tr>
             <th>Ouvrier</th>
-            <td align="center">300</td>
-            <td align="right">300-399</td>
+            <td align="center">400</td>
             <td> Poste fixe pour appeler en interne sauf le directeur </td>
         </tr>
     </tbody>
