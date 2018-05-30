@@ -33,3 +33,6 @@ Pour supprimer une adresse :
 ## Troubleshooting
 
 https://www.mail-tester.com/
+
+`./setup.sh debug show-mail-logs
+`
