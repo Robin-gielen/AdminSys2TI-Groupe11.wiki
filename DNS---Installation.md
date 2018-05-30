@@ -1,8 +1,8 @@
-Installation 
+## Installation 
 
 Téléchargement de l’image :
 
-docker pull sameersbn/bind :latest
+`docker pull sameersbn/bind :latest`
 
 Lancement de l’image :
 
