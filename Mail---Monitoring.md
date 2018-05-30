@@ -6,4 +6,4 @@ Nous avons obtenu la note de 8,7/10
 
 Nous avons également essayé sur un autre testeur de mail pour être sur : http://mailtester.com/testmail.php
 
-![](http://zupimages.net/viewer.php?id=18/22/856k.png)
+![](https://www.zupimages.net/up/18/22/856k.png)
