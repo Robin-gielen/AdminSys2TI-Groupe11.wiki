@@ -15,7 +15,7 @@ Nous utilisons Thunderbird comme client mail, voici la configuration pour ajoute
 
 ![](https://image.noelshack.com/fichiers/2018/22/3/1527667892-telechargement-6.png)
 
-Voici la liste des adresses mail crées 
+Voici la liste des adresses mail crées avec leur mot de passe
 
 * conctact@wt11.ephec-ti.be
 contact
