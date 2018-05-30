@@ -6,7 +6,7 @@
 
 2.2 [Configuration](https://github.com/Robin-gielen/AdminSys2TI-Groupe11/wiki/DNS---Configuration)
 
-2.3 [Monitoring](https://github.com/Robin-gielen/AdminSys2TI-Groupe11/wiki/DNS---Installation )
+2.3 [Monitoring](https://github.com/Robin-gielen/AdminSys2TI-Groupe11/wiki/DNS---Monitoring)
 
 3 WEB 
 
