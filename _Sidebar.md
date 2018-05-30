@@ -1,4 +1,4 @@
-1 [Accueil](https://github.com/Robin-gielen/AdminSys2TI-Groupe11/wiki/Home/_edit)
+1 [Accueil](https://github.com/Robin-gielen/AdminSys2TI-Groupe11/wiki)
 
 2 DNS 
 
