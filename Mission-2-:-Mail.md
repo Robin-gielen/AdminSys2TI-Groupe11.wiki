@@ -29,6 +29,10 @@ Pour créer une adresse mail, voici la commande :
 Pour supprimer une adresse : 
 `./setup.sh email del user@domain`
 
+conctact@wt11.ephec-ti.be
+contact
+
+
 directeur@wt11.ephec-ti.be
 directeur
 
