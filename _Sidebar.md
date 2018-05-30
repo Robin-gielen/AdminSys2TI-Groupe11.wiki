@@ -20,30 +20,30 @@
 
 4 DB
 
-4.1 [Installation ](https://github.com/Robin-gielen/AdminSys2TI-Groupe11/wiki/DNS---Installation)
+4.1 [Installation ](https://github.com/Robin-gielen/AdminSys2TI-Groupe11/wiki/DB---Installation)
 
-4.2 [Configuration](https://github.com/Robin-gielen/AdminSys2TI-Groupe11/wiki/DNS---Configuration)
+4.2 [Configuration](https://github.com/Robin-gielen/AdminSys2TI-Groupe11/wiki/DB---Configuration)
 
-4.3 [Monitoring](https://github.com/Robin-gielen/AdminSys2TI-Groupe11/wiki/DNS---Monitoring)
+4.3 [Monitoring](https://github.com/Robin-gielen/AdminSys2TI-Groupe11/wiki/DB---Monitoring)
 
-4.4 [Troubleshooting](https://github.com/Robin-gielen/AdminSys2TI-Groupe11/wiki/DNS---Troubleshooting)
+4.4 [Troubleshooting](https://github.com/Robin-gielen/AdminSys2TI-Groupe11/wiki/DB---Troubleshooting)
 
 5 MAIL
 
-5.1 [Installation ](https://github.com/Robin-gielen/AdminSys2TI-Groupe11/wiki/DNS---Installation )
+5.1 [Installation ](https://github.com/Robin-gielen/AdminSys2TI-Groupe11/wiki/MAIL---Installation )
 
-5.2 [Configuration](https://github.com/Robin-gielen/AdminSys2TI-Groupe11/wiki/DNS---Configuration)
+5.2 [Configuration](https://github.com/Robin-gielen/AdminSys2TI-Groupe11/wiki/MAIL---Configuration)
 
-5.3 [Monitoring](https://github.com/Robin-gielen/AdminSys2TI-Groupe11/wiki/DNS---Monitoring)
+5.3 [Monitoring](https://github.com/Robin-gielen/AdminSys2TI-Groupe11/wiki/MAIL---Monitoring)
 
-5.4 [Troubleshooting](https://github.com/Robin-gielen/AdminSys2TI-Groupe11/wiki/DNS---Troubleshooting)
+5.4 [Troubleshooting](https://github.com/Robin-gielen/AdminSys2TI-Groupe11/wiki/MAIL---Troubleshooting)
 
 6 VoIP
 
-6.1 [Installation ](https://github.com/Robin-gielen/AdminSys2TI-Groupe11/wiki/DNS---Installation )
+6.1 [Installation ](https://github.com/Robin-gielen/AdminSys2TI-Groupe11/wiki/VoIP---Installation )
 
-6.2 [Configuration](https://github.com/Robin-gielen/AdminSys2TI-Groupe11/wiki/DNS---Configuration)
+6.2 [Configuration](https://github.com/Robin-gielen/AdminSys2TI-Groupe11/wiki/VoIP---Configuration)
 
-6.3 [Monitoring](https://github.com/Robin-gielen/AdminSys2TI-Groupe11/wiki/DNS---Monitoring)
+6.3 [Monitoring](https://github.com/Robin-gielen/AdminSys2TI-Groupe11/wiki/VoIP---Monitoring)
 
-6.4 [Troubleshooting](https://github.com/Robin-gielen/AdminSys2TI-Groupe11/wiki/DNS---Troubleshooting)
+6.4 [Troubleshooting](https://github.com/Robin-gielen/AdminSys2TI-Groupe11/wiki/VoIP---Troubleshooting)
