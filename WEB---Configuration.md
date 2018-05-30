@@ -10,7 +10,10 @@ Pour changer les pages web qui sont disponibles ou le comportement du serveur we
 Par exemple, si on veut ajouter la page accueil.wt11.ephec-ti.be : 
 1)	Créer la page html pour l’accueil et la placer dans le dossier html
 2)	Créer le fichier accueil.wt11.ephec-ti.be et écrire dedans la configuration du site
-3)	Ajouter les deux lignes suivantes au Dockerfile :
-`COPY ./sites/accueil.wt11.ephec-ti.be /etc/nginx/sites-available/`
-`RUN ln -s /etc/nginx/sites-available/accueil.wt11.ephec-ti.be /etc/nginx/sites-enabled/`
+3)	Ajouter les deux lignes suivantes au Dockerfile : 
+
+- `COPY ./sites/accueil.wt11.ephec-ti.be /etc/nginx/sites-available/`
+
+- `RUN ln -s /etc/nginx/sites-available/accueil.wt11.ephec-ti.be /etc/nginx/sites-enabled/`
+
 4)	Build l’image et la lancer via docker
