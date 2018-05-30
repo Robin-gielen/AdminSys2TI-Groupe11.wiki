@@ -28,7 +28,7 @@ Pour l'ajout/suppression d'un utilisateur, référencez-vous au fichier users.co
         <tr>
             <th>Comptables</th>
             <td align="center"></td>
-            <td>Ils se trouvent à 2 endroits différents. Ils peuvent appeler l'exterieur et l'interieur sauf le directeur. L'appel se fait sur les 2 lignes, le 1er qui décroche a l'appel.</td>
+            <td>Il y a un numéro pour le bureau des comptable et un numéro unique pour chaque comptable</td>
         </tr>
         <tr>
             <td>Comptable Bureau</td>
