@@ -19,4 +19,4 @@ Options :
 
 -v : Créer un volume entre les fichiers du vps et du containeur
 
-robingielen/voip
+robingielen/voip : Image docker utilisée
