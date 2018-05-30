@@ -29,6 +29,8 @@ Pour créer une adresse mail, voici la commande :
 Pour supprimer une adresse : 
 `./setup.sh email del user@domain`
 
+Nous utilisons Thunderbird comme client mail, voici la configuration pour ajouter un utilisateur
+
 ![](https://image.noelshack.com/fichiers/2018/22/3/1527667892-telechargement-6.png)
 
 conctact@wt11.ephec-ti.be
